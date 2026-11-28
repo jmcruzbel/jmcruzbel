@@ -82,7 +82,7 @@ También desarrollo soluciones con **React, React Native, Vue.js y Odoo 19**, cu
 ## Estadísticas de GitHub
 
 <p align="center">
-  <img src="https://my-stats-juan-manuels-projects-a1195671.vercel.app/api?username=jmcruzbel&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true&bg_color=061A40&title_color=38BDF8&icon_color=38BDF8&text_color=ffffff&hide=contribs,issues&locale=es&custom_title=Estadísticas%20de%20Juan%20Manuel" height="150" alt="GitHub Stats" />
+<img src="https://my-stats-juan-manuels-projects-a1195671.vercel.app/api?username=jmcruzbel&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true&bg_color=061A40&title_color=38BDF8&icon_color=38BDF8&text_color=ffffff&hide=stars,contribs&locale=es&custom_title=Estadísticas%20de%20Juan%20Manuel&cache_seconds=1800" height="150" alt="GitHub Stats" />
   &nbsp;
   <img src="https://my-stats-juan-manuels-projects-a1195671.vercel.app/api/top-langs/?username=jmcruzbel&count_private=true&hide=html,css,c%23&langs_count=5&layout=compact&theme=tokyonight&hide_border=true&bg_color=061A40&title_color=38BDF8&text_color=ffffff&locale=es" height="150" alt="Top Languages" />
 </p>
