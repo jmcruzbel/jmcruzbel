@@ -109,7 +109,7 @@ También desarrollo soluciones con **React, React Native, Vue.js y Odoo 19**, cu
     <img
       src="https://img.shields.io/badge/Portafolio-7C3AED?style=flat-square&logo=googlechrome&logoColor=white"
       alt="Portafolio"
-      width="100"
+      width="101"
       height="30"
     />
   </a>
