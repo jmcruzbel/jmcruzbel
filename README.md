@@ -53,7 +53,7 @@ Desarrollador Full Stack con foco en el backend, apasionado por las arquitectura
       <h3>Bases de Datos</h3>
       <br>
       <img
-        width="285"
+        width="380"
         src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase"
         alt="Bases de Datos"
       />
