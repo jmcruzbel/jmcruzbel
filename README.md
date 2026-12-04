@@ -2,7 +2,7 @@
 
 <img
   width="100%"
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,50:0A4D8C,100:38BDF8&height=220&section=header&text=Juan%20Manuel%20Cruz%20Beltr%C3%A1n&fontSize=46&fontAlignY=38&fontColor=ffffff&desc=Java%20%C2%B7%20Python%20%C2%B7%20React%20%C2%B7%20Vue%20%F0%9F%87%A8%F0%9F%87%B7&descAlignY=60&descSize=20&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:061A40,50:0A4D8C,100:38BDF8&height=220&section=header&text=Juan%20Manuel%20Cruz%20Beltr%C3%A1n&fontSize=46&fontAlignY=38&fontColor=ffffff&desc=Full%20Stack%20Software%20Developer%20%F0%9F%87%A8%F0%9F%87%B7&descAlignY=60&descSize=20&animation=fadeIn"
   alt="Header Juan Manuel Cruz Beltrán"
 />
 
@@ -41,7 +41,7 @@ Desarrollador Full Stack con foco en el backend, apasionado por las arquitectura
       <br>
       <img
         width="380"
-        src="https://skillicons.dev/icons?i=react,vue,ts,js,html,css,tailwind"
+        src="https://skillicons.dev/icons?i=ts,react,vue,html"
         alt="Frontend"
       />
       <br><br>
@@ -76,7 +76,6 @@ Desarrollador Full Stack con foco en el backend, apasionado por las arquitectura
 <p align="center">
   <img src="https://img.shields.io/badge/Odoo_19-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo 19" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
   <img src="https://img.shields.io/badge/SonarQube-126ED3?style=for-the-badge&logo=sonarqubeserver&logoColor=white" alt="SonarQube" />
 </p>
 
@@ -111,7 +110,7 @@ Capturas, arquitectura y decisiones de cada uno en mi **[portafolio](https://man
 <p align="center">
 <img src="https://my-stats-juan-manuels-projects-a1195671.vercel.app/api?username=jmcruzbel&count_private=true&include_all_commits=true&show_icons=true&theme=tokyonight&hide_border=true&bg_color=061A40&title_color=38BDF8&icon_color=38BDF8&text_color=ffffff&hide=stars,contribs&locale=es&custom_title=Estadísticas%20de%20Juan%20Manuel&cache_seconds=1800" height="150" alt="GitHub Stats" />
   &nbsp;
-  <img src="https://my-stats-juan-manuels-projects-a1195671.vercel.app/api/top-langs/?username=jmcruzbel&count_private=true&hide=html,css,c%23&langs_count=5&layout=compact&theme=tokyonight&hide_border=true&bg_color=061A40&title_color=38BDF8&text_color=ffffff&locale=es" height="150" alt="Top Languages" />
+  <img src="https://my-stats-juan-manuels-projects-a1195671.vercel.app/api/top-langs/?username=jmcruzbel&count_private=true&hide=html,css,c%23,vue&langs_count=4&layout=compact&theme=tokyonight&hide_border=true&bg_color=061A40&title_color=38BDF8&text_color=ffffff&locale=es" height="150" alt="Top Languages" />
 </p>
 
 </div>
